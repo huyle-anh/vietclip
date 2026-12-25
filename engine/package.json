@@ -1,0 +1,7 @@
+{
+  "name": "vietclip-engine",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test.mjs" },
+  "dependencies": { "@huggingface/transformers": "3.8.1" }
+}
